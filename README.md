@@ -69,6 +69,7 @@
   <h4> 📊 Data Analytics & Data Science Projects</h4>
 <ul>
   <li>🦠 <strong>Hantavirus Epidemiology Data Analysis</strong> <a href="https://github.com/reshmaharidhas/Data-Analysis-of-Hantavirus-Epidemiology-worldwide">Visit the <strong>GitHub repo</strong> here</a>.</li>
+  <li>🛩️ <strong>US Flight Delays and Cancellations Analysis</strong><a href="https://github.com/reshmaharidhas/US-flight-Delays-and-Cancellations-Analysis">Visit the <strong>GitHub repo</strong> here</a></li>
   <li>📶  <strong>Telecom Customer Churn Data Analysis</strong> <a href="https://github.com/reshmaharidhas/Data-Analysis-of-Telecom-Customer-Churn">Visit the <strong>GitHub repo</strong> here</a></li>
   <li>✈️ <strong>New Zealand Airfares Data Analysis</strong> <a href="https://github.com/reshmaharidhas/Data-Analysis-of-airfares-in-New-Zealand">Visit the <strong>GitHub repo</strong> here</a>.</li>
   <li>🔌 <strong>EV charging stations in New Zealand Data Analysis</strong> <a href="https://github.com/reshmaharidhas/Data-Analysis-of-EV-charging-stations-in-New-Zealand">Visit the <strong>GitHub repo</strong> here</a></li>
